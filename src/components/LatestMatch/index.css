@@ -1,0 +1,41 @@
+.latest-match {
+  background-color: #ffffff33;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  color: #ffffff;
+  margin: 20px 0;
+}
+
+.latest-match-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.competing-logo {
+  width: 100px;
+}
+
+.match-info {
+  text-align: right;
+}
+
+.match-right-para {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.result-team {
+  margin-top: 0px;
+}
+
+.title-team {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.date-team {
+  font-weight: 700;
+}
